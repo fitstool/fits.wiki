@@ -8,4 +8,5 @@ Welcome to the fits wiki!
 
 **Tomcat deployment architecture**
 
-blah blah
+Notes:
+Clients will still require fits.jar to process the output
