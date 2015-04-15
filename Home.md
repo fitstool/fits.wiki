@@ -3,8 +3,9 @@ Welcome to the fits wiki!
 **Proposal for FITS as a service**
 
 **Service API**
-* Pass FITS parameters as stream
 * Pass FITS parameters as file
+method: sendFitsExamineResponse()
+This method accepts a file's name and path, reads the data file as an inputstream and returns FITS output for client-side examination.
 
 The first tests are using [Apache ThreadPool](http://commons.apache.org/dormant/threadpool/).
 
