@@ -1,6 +1,6 @@
-**Proposal for FITS as a service**
+## Proposal for FITS as a service
 
-**Service API**
+### Service API
 
 Pass FITS parameters as file<br>
 method: sendFitsExamineResponse()<br>
