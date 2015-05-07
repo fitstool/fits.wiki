@@ -1,0 +1,1 @@
+We added the ability to suppress MD5 calculation by file type.
