@@ -1,7 +1,7 @@
 FITS Release Notes
 =====
 
-## Version 1.0.0 (--/--/--)
+## Version 1.0.0 (TBD)
 
 - Change compiler compliance to Java 7. Was mistakenly set at Java 8.
 - Exclude video files from being processed by Tika. File extensions added to TikaTool in fits.xml.
