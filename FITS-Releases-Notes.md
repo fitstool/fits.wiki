@@ -3,6 +3,9 @@ FITS Release Notes
 
 ## Version 1.0.0 (TBD)
 
+- Remove font tags from JHOVE output of PDF's; update corresponding tests; Bring all JHOVE XSLT up to 2.0.
+- Remove unit tests using protected word processing files -- these files not handled by FITS.
+- Make executable scripts have execute flag set in build.xml.
 - Change compiler compliance to Java 7. Was mistakenly set at Java 8.
 - Exclude video files from being processed by Tika. File extensions added to TikaTool in fits.xml.
 - FITS JAR file build artifact now contains version number as part of file name.
