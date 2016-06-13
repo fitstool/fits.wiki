@@ -2,7 +2,7 @@ FITS Release Notes
 =====
 
 ## Version 1.0.0 (TBD)
-
+- Update licensing at top of source files for consistency across FITS project.
 - Add .pcd file extension to JHOVE tool exclusion list in fits.xml.
 - Remove font tags from JHOVE output of PDF's; update corresponding tests; Bring all JHOVE XSLT up to 2.0.
 - Remove unit tests using protected word processing files -- these files not handled by FITS.
