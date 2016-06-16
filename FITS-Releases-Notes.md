@@ -3,14 +3,16 @@ FITS Release Notes
 
 ## Version 1.0.0 (TBD)
 - Update licensing at top of source files for consistency across FITS project.
+- Integrate Video containing Closed Caption Roles and Relationships into FITS.
 - Add .pcd file extension to JHOVE tool exclusion list in fits.xml.
-- Remove font tags from JHOVE output of PDF's; update corresponding tests; Bring all JHOVE XSLT up to 2.0.
+- Remove font tag prefixes from JHOVE font output when processing PDF's; update corresponding tests; Bring all JHOVE XSLT up to 2.0.
 - Remove unit tests using protected word processing files -- these files not handled by FITS.
 - Make executable scripts have execute flag set in build.xml.
 - Change compiler compliance to Java 7. Was mistakenly set at Java 8.
+- Include Javadocs in fits.zip release artifact.
 - Exclude video files from being processed by Tika. File extensions added to TikaTool in fits.xml.
 - FITS JAR file build artifact now contains version number as part of file name.
-- Create FITS output and, optionally, DocumentDM output for word processing formats (.doc, .docx, .epub, .odt, .pdf, .wp, .rtf, .wpd).
+- Create FITS output and, optionally, DocumentMD schema output for word processing formats (.doc, .docx, .epub, .odt, .pdf, .wp, .rtf, .wpd).
 - All test classes now use JUnit 4 annotations.
 - All test classes that use XmlUnit no longer extend XmlUnit but, instead, use utility classes.
 - Some (but not yet all) test classes extend AbstractLoggingTest which loads a new Log4j configuration file, tests.log4j.properties, so that test logging can be set at different levels than the default log4j.properties file that is used by the FITS application.
