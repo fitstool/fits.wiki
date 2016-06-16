@@ -1,6 +1,3 @@
-FITS Release Notes
-=====
-
 ## Version 1.0.0 (TBD)
 - Update licensing at top of source files for consistency across FITS project.
 - Integrate Video containing Closed Caption Roles and Relationships into FITS.
