@@ -1,4 +1,3 @@
-# Welcome to the FITS wiki!
 You can read the release notes [here](https://github.com/harvard-lts/fits/wiki/FITS-Releases-Notes).
 
 ## FITS as a Service
