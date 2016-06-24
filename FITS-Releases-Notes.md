@@ -16,6 +16,7 @@
 - Separate logging for unit tests that extend base class AbstractLoggingTest.java which uses tests.log4j.properties to initialize logging.
 - Fits.java now only initializes logging with this project's log4j.properties if the system property "log4j.configuration" hasn't already been set, possibly by an external system using FITS. This allows for not overriding the setting of the test classes as well.
 - Make FITS logging via Log4j configuration file initialized externally by setting the Log4j environment variable -Dlog4j.configuration=/path/to/log4j.properties or -Dlog4j.configuration=file://path/to/log4j.properties more robust with fallback to default properties if property does not exist, is invalid, or exception is thrown.
+- Many bug fixes and performance improvements.
 
 ## Version 0.10.2 (4/12/16)
 
