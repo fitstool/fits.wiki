@@ -1,4 +1,4 @@
-## Version 1.0.0 (TBD)
+## Version 1.0.0 (6/24/16)
 - Update licensing at top of source files for consistency across FITS project.
 - Integrate Video containing Closed Caption Roles and Relationships into FITS.
 - Add .pcd file extension to JHOVE tool exclusion list in fits.xml.
