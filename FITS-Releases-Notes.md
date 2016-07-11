@@ -1,3 +1,6 @@
+## Version 1.0.1 (TBD)
+- LIBDRS-4440 - Add "typeLabel" attribute on the Ebucore "containerFormat/comment" so that consumers of the Ebucore technical metadata can clearly differentiate between the format and formatProfile data created.
+
 ## Version 1.0.0 (6/24/16)
 - Update licensing at top of source files for consistency across FITS project.
 - Integrate Video containing Closed Caption Roles and Relationships into FITS.
