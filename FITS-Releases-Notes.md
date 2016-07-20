@@ -1,5 +1,7 @@
 ## Version 1.0.1 (TBD)
 - LIBDRS-4440 - Add "typeLabel" attribute on the Ebucore "containerFormat/comment" so that consumers of the Ebucore technical metadata can clearly differentiate between the format and formatProfile data created.
+- LIBDRS-4571 - Improved error handling by adding input file name when problem creating standard schema output.
+- LIBDRS-4677 - Bug fixes related to handling of certain types of video files via the FITS API.
 
 ## Version 1.0.0 (6/24/16)
 - Update licensing at top of source files for consistency across FITS project.
