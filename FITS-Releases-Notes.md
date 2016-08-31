@@ -5,6 +5,7 @@
 - LIBDRS-4440 - Add "typeLabel" attribute on the Ebucore "containerFormat/comment" so that consumers of the Ebucore technical metadata can clearly differentiate between the format and formatProfile data created.
 - LIBDRS-4571 - Improved error handling by adding input file name when problem creating standard schema output.
 - LIBDRS-4677 - Bug fixes related to handling of certain types of video files via the FITS API.
+
 ## Version 1.0.0 (6/24/16)
 - Update licensing at top of source files for consistency across FITS project.
 - Integrate Video containing Closed Caption Roles and Relationships into FITS.
@@ -26,7 +27,6 @@
 - Many bug fixes and performance improvements.
 
 ## Version 0.10.2 (4/12/16)
-
 - Add MXF codec creation from CodecId, as CodecCC is not present.
 - Add validation of codecs in ots descriptor validation for MXF (ots).
 - Remove some mimetypes from valid list in ots descriptor validation (ots).
@@ -39,7 +39,6 @@
 - Add HAS_SUPPLEMENT relationship to VideoObject (ots).
 
 ## Version 0.10.1 (3/4/16)
-
 - fits.jar is no longer included in source control since it is the primary build artifact of this project. It will be available only in a FITS released ZIP file.
 - fits.jar is no longer needed to run unit tests. All source files are compiled to the 'build' directory rather than being compiled into the source directories. This 'build'
 directory is now used to resolve classes rather than fits.jar.
@@ -51,7 +50,6 @@ directory is now used to resolve classes rather than fits.jar.
 - revised the version of ots.jar to support validation of text/*.
 
 ## Version 0.10.0 (1/21/16)
-
 - Added the latest OTS jar file with Codec changes and additional Video MIME type inclusion.
 - Removed a conflict for DROID with some XML files.
 - Removed some TODO and TBD defaults in Video byteOrder and compression.
@@ -60,11 +58,9 @@ directory is now used to resolve classes rather than fits.jar.
 - FITS-129 - Bug fix - Identity section of output does not properly remove tool identifying less specific file and mime type.
 
 ## Version 0.9.0 (12/7/15)
-
 This release contains a major refactoring of how JAR files are handled by the tools that are Java-based.
 JAR files specific to each tool are loaded within their own custom class loader.
 Details for configuring a new Java-based tool are in edu.harvard.hul.ois.fits.tools.ToolBelt.java and on the [fitstool](http://fitstool.org) site.
-
 Video - Normalized height and width values in FITS default output.
 Update of the following tools used by FITS:
 * DROID 6.1.5
@@ -78,7 +74,6 @@ Revised licensing details of MediaInfo 3rd party libraries.
 log4j.properties has been moved to the top level directory.
 
 ## Version 0.8.10 (10/21/15)
-
 NOTE:
 This is the first official release of Video support using the MediaInfo tool.
 
