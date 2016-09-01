@@ -1,6 +1,7 @@
 ## Version 1.0.2 (TBD)
 - FITS startup scripts resolve symlinks before loading relative paths. Pull Request [90](https://github.com/harvard-lts/fits/pull/90).
-- Bug fix for File Utility detecting HTML files. Pull Request [102](https://github.com/harvard-lts/fits/pull/102).
+- Bug fix for File Utility detecting HTML files. Pull request [102](https://github.com/harvard-lts/fits/pull/102).
+- Bug fix for File Utility handling XML files. Pull request [104](https://github.com/harvard-lts/fits/pull/104).
 
 ## Version 1.0.1 (7/20/16)
 - LIBDRS-4440 - Add "typeLabel" attribute on the Ebucore "containerFormat/comment" so that consumers of the Ebucore technical metadata can clearly differentiate between the format and formatProfile data created.
