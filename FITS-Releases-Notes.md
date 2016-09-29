@@ -1,6 +1,7 @@
 ## Version 1.0.3 (TBD)
 - Add additional format and mimetype normalizations for MS Word documents.
 - Remove source code from distribution release on http://fitstool.org as it should only be available on GitHub.
+- LIBDRS-5076 - change logging message to WARN (from ERROR) when unable to convert FITS output to standard schema.
 
 ## Version 1.0.2 (10/13/16)
 - FITS startup scripts resolve symlinks before loading relative paths. Pull Request [90](https://github.com/harvard-lts/fits/pull/90).
