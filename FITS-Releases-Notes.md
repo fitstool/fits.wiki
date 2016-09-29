@@ -1,3 +1,6 @@
+## Version 1.0.3 (TBD)
+- Add additional format and mimetype normalizations for MS Word documents.
+
 ## Version 1.0.2 (10/13/16)
 - FITS startup scripts resolve symlinks before loading relative paths. Pull Request [90](https://github.com/harvard-lts/fits/pull/90).
 - Bug fix for File Utility detecting HTML files. Pull request [102](https://github.com/harvard-lts/fits/pull/102).
