@@ -1,4 +1,4 @@
-## Version 1.0.3 (TBD)
+## Version 1.0.3 (10/18/16)
 - LIBDRS-5053 - Add additional format and mimetype normalizations for MS Word documents.
 - Remove source code from distribution release on http://fitstool.org as it should only be available on GitHub.
 - LIBDRS-5076 - change logging message to WARN (from ERROR) when unable to convert FITS output to standard schema.
