@@ -1,5 +1,5 @@
 ## Version 1.0.4 (12/6/16)
-- FITS fails to generate MIX output for certain TIFFs
+- LIBDRS-5209 - FITS fails to generate MIX output for certain TIFFs
 
 ## Version 1.0.3 (10/18/16)
 - LIBDRS-5053 - Add additional format and mimetype normalizations for MS Word documents.
