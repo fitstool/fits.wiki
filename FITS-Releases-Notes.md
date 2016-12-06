@@ -1,4 +1,4 @@
-## Version 1.0.4 (TBD)
+## Version 1.0.4 (12/6/16)
 - FITS fails to generate MIX output for certain TIFFs
 
 ## Version 1.0.3 (10/18/16)
