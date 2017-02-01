@@ -1,3 +1,6 @@
+## Version 1.0.5 (2/1/17)
+- Update to most recent version of the OTS JAR file.
+
 ## Version 1.0.4 (12/6/16)
 - LIBDRS-5209 - FITS fails to generate MIX output for certain TIFFs
 
