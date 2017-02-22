@@ -1,3 +1,7 @@
+## Version 1.0.6 (TBD)
+- Fix XSLT of tool output for JPEG EXIF files to provide better MIX metadata output.
+- Update to most recent version of the OTS JAR file.
+
 ## Version 1.0.5 (2/1/17)
 - Update to most recent version of the OTS JAR file.
 
