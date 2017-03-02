@@ -1,4 +1,4 @@
-## Version 1.0.6 (TBD)
+## Version 1.0.6 (3/2/2017)
 - LIBDRS-5575 - Fix XSLT of tool output for JPEG EXIF files to provide better MIX metadata output.
 - Update to most recent version of the OTS JAR file.
 
