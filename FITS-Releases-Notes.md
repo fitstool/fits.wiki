@@ -1,3 +1,6 @@
+## Version 1.0.7 (TBD)
+-  LIBDRS-5676 FITS fails when attempting to convert a non-numeric String to an Integer or Double during conversion of FITS metadata to MIX format (and possibly to other standard output formats).
+
 ## Version 1.0.6 (3/2/2017)
 - LIBDRS-5575 - Fix XSLT of tool output for JPEG EXIF files to provide better MIX metadata output.
 - Update to most recent version of the OTS JAR file.
