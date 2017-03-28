@@ -1,3 +1,6 @@
+## Version (next) (TBD)
+- Refactor JUnit tests to bring common functionality into new base class for XMLUnit tests.
+
 ## Version 1.0.7 (3/22/2017)
 -  LIBDRS-5676 FITS fails when attempting to convert a non-numeric String to an Integer or Double during conversion of FITS metadata to MIX format (and possibly to other standard output formats).
 - FitsException.java and FitsToolException.java now take a Throwable rather than Exception as constructor arguments.
