@@ -1,4 +1,4 @@
-## Version (next) (TBD)
+## Version (?) (TBD)
 - Refactor JUnit tests to bring common functionality into new base class for XMLUnit tests.
 
 ## Version 1.0.7 (3/22/2017)
