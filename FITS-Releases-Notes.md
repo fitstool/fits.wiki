@@ -1,4 +1,8 @@
-## Version (?) (TBD)
+## Version (1.1.0) (TBD)
+Due to changes in the public API in `Fits.java` and `FitsOutput.java`, and how new tools must be implemented to be included in FITS, the minor version number has been incremented.
+- Some static members of `Fits.java` have been changed to be instance variables with getters.
+- In `FitsOutput.java` the public static `VERSION` member has been made private and is now available via a getter.
+- All new classes that implement the interface `Tool.java` must have a 1-argument constructor that takes `Fits` as an argument. See the method `createToolClassInstance()` in `ToolBelt.java` to see how this is implemented with Reflection.
 - Refactor JUnit tests to bring common functionality into new base class for XMLUnit tests.
 
 ## Version 1.0.7 (3/22/2017)
