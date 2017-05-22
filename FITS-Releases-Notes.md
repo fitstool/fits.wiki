@@ -1,5 +1,5 @@
 ## Version (1.1.1) (TBD)
-- The deprecated static `VERSION` in FitsOutput.java has been removed with this release. From now on the instance method getFitsVersion() should be used. NOTE: The value returned by this method call will reflect the FITS version used in the creation of this FitsOutput instance, not the version of FITS currently being used (which was previously the case).
+- The deprecated static `VERSION` in FitsOutput.java has been removed with this release. From now on the instance method getFitsVersion() should be used. NOTE: The value returned by this method call will reflect the FITS version used in the creation of data passed into the constructor of this FitsOutput instance, not the version of FITS currently being used (which was previously the case).
 - The DROID tool within FITS has been modified so that it processes .mov large files much faster while providing the same metadata.
 ## Version (1.1.0) (5/1/2017)
 Due to changes in the public API in `Fits.java` and `FitsOutput.java`, and how new tools must be implemented to be included in FITS, the minor version number has been incremented.
