@@ -1,4 +1,4 @@
-## Version (1.1.1) (TBD)
+## Version (1.1.1) (5/30/2017)
 - In the class `FitsOutput.java`, the instance method `getFitsVersion()` reflects the version of FITS that generated the FitsOutput instance, which could be a version different than the version of FITS currently being used. (The version of FITS in use is reflected by the value `Fits.VERSION`.
 - A new configuration value has been added to fits.xml. The DROID tool within FITS has been modified so that it can process large files such as .mov and .mxf files much faster while providing the same metadata since metadata in those files can be retrieved at the beginning of the file. The new attribute `<droid_read_limit include-exts="mov,mxf" read-limit-kb="64" />` allows for configuring which file types to limit processing by DROID and by what amount.
 ## Version (1.1.0) (5/1/2017)
