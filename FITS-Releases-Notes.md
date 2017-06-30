@@ -4,6 +4,7 @@
 - DROID signature file update to version 90 (from version 82).
 - Remove the deprecated static member from the Java class FitsOutput.
 - Add additional normalization for Word Perfect formats in format_map.txt
+- Update to latest OTS -- ots-1.0.16.jar.
 
 ## Version (1.1.1) (5/30/2017)
 - In the class `FitsOutput.java`, the instance method `getFitsVersion()` reflects the version of FITS that generated the FitsOutput instance, which could be a version different than the version of FITS currently being used. (The version of FITS in use is reflected by the value `Fits.VERSION`.
