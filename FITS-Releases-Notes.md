@@ -4,7 +4,7 @@
 - DROID signature file update to version 90 (from version 82).
 - Remove the deprecated static member from the Java class FitsOutput.
 - Add additional normalization for Word Perfect formats in format_map.txt.
-- Update to latest OTS -- ots-1.0.49.jar.
+- Update to latest OTS JAR file.
 - Update hierarchy for JPEG EXIF file format in fits_format_tree.xml.
 - Add m4a file extension to DROID tool exclusion list in fits.xml since DROID misidentifies as a video file.
 
