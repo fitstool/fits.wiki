@@ -1,4 +1,4 @@
-## Version 1.2.1 (TBD)
+## Version 1.2.1 (4/10/2018)
 - Fix XSLT error on processing multi-page TIFF files. Only first value (from first page of a multi-page) of X- and Y-sampling frequency is used to calculate sampling frequency in FITS metadata.
 - Add ability to point to external fits.xml config file from command line using parameter -f <path to fits.xml>
 - Embedded 'file utility' tool, which accesses OS level 'file' application now provides additional data on OSX 10.12.6. This data needs to be normalized via XSLT to avoid conflicts in <identification> section of FITS metadata output.
