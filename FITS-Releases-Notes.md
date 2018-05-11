@@ -1,5 +1,6 @@
 ## Version 1.3.0 (TBD)
-- Allow for Java heap size to be set in the Unix and Windows shell scripts.
+- Allow for Java heap size to be set in the Unix (fits-env.sh) and Windows (fits.bat) shell scripts.
+- The ZIP file artifact is now built using Maven instead of Ant. The output of this file is in the target directory.
 
 ## Version 1.2.1 (4/10/2018)
 - Fix XSLT error on processing multi-page TIFF files. Only first value (from first page of a multi-page) of X- and Y-sampling frequency is used to calculate sampling frequency in FITS metadata.
