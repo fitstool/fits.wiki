@@ -1,7 +1,7 @@
 ## Version 1.3.1 (TBD)
 - Add mp3 to Jhove exclusion list in fits.xml; Add unit tests for mp3 files.
 - DROID updated to version 6.3, updated signature file to V93.
-- Tika updated to version 1.18. Tika output warnings about not processing JPEG2000 files. This is due to a missing (left out) dependency that is not compatible with the Apache 2.0 license (for both Tika and FITS). This can be added independently. See: [JAI Image I/O](https://pdfbox.apache.org/2.0/dependencies.html#jai-image-io)
+- Tika updated to version 1.18. Tika now outputs warnings about not processing JPEG2000 files. This is due to a missing (left out) dependency that is not compatible with the Apache 2.0 license (for both Tika and FITS). This can be added independently. See: [JAI Image I/O](https://pdfbox.apache.org/2.0/dependencies.html#jai-image-io)
 
 ## Version 1.3.0 (6/7/2018)
 - Allow for Java heap size to be set in the Unix (fits-env.sh) and Windows (fits.bat) shell scripts.
