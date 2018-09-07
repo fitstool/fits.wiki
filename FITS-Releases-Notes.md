@@ -1,5 +1,6 @@
 ## Version 1.3.1 (TBD)
 - DROID updated to version 6.3.
+-- Updated signature file to V93.
 - Tika updated to version 1.18.
 - Add mp3 to Jhove exclusion list in fits.xml; Add unit tests for mp3 files.
 
