@@ -3,7 +3,7 @@
 - DROID updated to version 6.4, updated signature file to V93.
 - Tika updated to version 1.18. Tika now outputs warnings about not processing JPEG2000 files. This is due to a missing (left out) dependency that is not compatible with the Apache 2.0 license (for both Tika and FITS). This can be added independently. See: [JAI Image I/O](https://pdfbox.apache.org/2.0/dependencies.html#jai-image-io)
 - Exiftool updated to version 11.01
-    - This version tends to identify PDFa documents as only PDF whereas earlier versions identified as PDFa. However, other tools properly identify PDFa documents. As a result, in rare cases metadata identified only by Exiftool is dropped due its this less specific file identification.
+    - This version tends to identify PDFa documents as only PDF whereas earlier versions identified as PDFa. However, other tools properly identify PDFa documents. As a result, in rare cases metadata identified only by Exiftool is dropped due its  less specific file identification.
 
 ## Version 1.3.0 (6/7/2018)
 - Allow for Java heap size to be set in the Unix (fits-env.sh) and Windows (fits.bat) shell scripts.
