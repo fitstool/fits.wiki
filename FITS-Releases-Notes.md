@@ -1,6 +1,7 @@
 ## Version 1.3.1 (TBD)
 - Add mp3 to Jhove exclusion list in fits.xml; Add unit tests for mp3 files.
-- DROID updated to version 6.4; updated signature file to V93.
+- DROID updated to version 6.4; updated signature file to V94.
+  - There has been two minor modifications to this signature file. See the README.txt file within the same [tools/droid](https://github.com/harvard-lts/fits/tree/master/tools/droid) folder where the signature file is located.
 - Tika updated to version 1.18.
     - There are now Tika outputs warnings -- which have been turned off via a new Tika configuration file -- about not processing JPEG2000 files. This is due to a missing (intentionally omitted) dependency that is not compatible with the Apache 2.0 license (for both Tika and FITS). This can be added independently. See: [JAI Image I/O](https://pdfbox.apache.org/2.0/dependencies.html#jai-image-io)
     - This new Tika configuration file, tika-config.xml, has been added to the directory xml/tika/. See [Apache Tika Configuration](https://tika.apache.org/1.18/configuring.html#Load_Error_Handling) to turn these warning messages back on.
