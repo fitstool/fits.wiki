@@ -1,5 +1,5 @@
 ## Version 1.3.1 (TBD)
-- Add mp3 to Jhove exclusion list in fits.xml; Add unit tests for mp3 files.
+- Added mp3 to Jhove file exclusion list in fits.xml; Add unit tests for mp3 files.
 - DROID updated to version 6.4; updated signature file to V94.
   - There have been two minor modifications to this signature file. See the README.txt file within the same [tools/droid](https://github.com/harvard-lts/fits/tree/master/tools/droid) folder where the signature file is located.
 - Tika updated to version 1.19.
