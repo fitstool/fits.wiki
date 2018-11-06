@@ -7,6 +7,7 @@
     - This new Tika configuration file, tika-config.xml, has been added to the directory xml/tika/. See [Apache Tika Configuration](https://tika.apache.org/1.18/configuring.html#Load_Error_Handling) to turn these warning messages back on.
 - Exiftool updated to version 11.14.
     - This version tends to identify PDF/A documents as only PDF whereas earlier versions identified as PDF/A. However, other tools properly identify PDF/A documents. As a result, in rare cases metadata identified only by Exiftool is dropped due its  less specific file identification.
+- Other bug fixes.
 
 ## Version 1.3.0 (6/7/2018)
 - Allow for Java heap size to be set in the Unix (fits-env.sh) and Windows (fits.bat) shell scripts.
