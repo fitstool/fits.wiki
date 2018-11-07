@@ -1,4 +1,4 @@
-## Version 1.4.0 (TBD)
+## Version 1.4.0 (11/7/2018)
 - Added mp3 to Jhove file exclusion list in fits.xml; Add unit tests for mp3 files.
 - DROID updated to version 6.4; updated signature file to V94.
   - There have been two minor modifications to this signature file. See the README.txt file within the same [tools/droid](https://github.com/harvard-lts/fits/tree/master/tools/droid) folder where the signature file is located.
