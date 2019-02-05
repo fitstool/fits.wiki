@@ -1,3 +1,8 @@
+## Version 1.4.1 (TBD)
+- Update Tika to v.1.19.1 due to security vulnerability.
+- Add m4a file extension to file utility tool exclusion list to avoid format conflict with Exiftool thus resulting in metadata output.
+- Add m4a file and test.
+
 ## Version 1.4.0 (11/7/2018)
 - Added mp3 to Jhove file exclusion list in fits.xml; Add unit tests for mp3 files.
 - DROID updated to version 6.4; updated signature file to V94.
