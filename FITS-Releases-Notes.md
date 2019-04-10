@@ -1,6 +1,6 @@
 ## Version 1.4.1 (TBD)
 - Update Tika to v.1.19.1 due to security vulnerability.
-- Add m4a file extension to file utility tool exclusion list to avoid format conflict with Exiftool thus resulting in metadata output.
+- Add m4a file extension to the file utility tool exclusion list to avoid a format conflict with Exiftool thus resulting in no metadata output.
 - Add m4a file and test.
 - Bug fixed: Identification of JP2000 files that are not well-formed did not go into generated metadata.
 
