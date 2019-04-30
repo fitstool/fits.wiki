@@ -1,4 +1,7 @@
-## Version 1.4.1 (TBD)
+## Version 1.4.2 (TBD)
+- Update Tika to v.1.20 due to security vulnerability.
+
+## Version 1.4.1 (4/10/2019)
 - Update Tika to v.1.19.1 due to security vulnerability.
 - Add m4a file extension to the file utility tool exclusion list to avoid a format conflict with Exiftool thus resulting in no metadata output.
 - Add m4a file and test.
