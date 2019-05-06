@@ -1,5 +1,6 @@
 ## Version 1.4.2 (TBD)
 - Update Tika to v.1.20 due to security vulnerability.
+- Improve JHOVE identification of TIFF EXIF files.
 
 ## Version 1.4.1 (4/10/2019)
 - Update Tika to v.1.19.1 due to security vulnerability.
