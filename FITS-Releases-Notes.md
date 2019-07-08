@@ -1,4 +1,5 @@
 ## Version 1.4.2 (TBD)
+- Add command line flag (-n) so that, if the input (-i) is a nested directory structure, the output (-o) will similarly be nested.
 - Update Tika to v.1.20 due to security vulnerability.
 - Improve JHOVE identification of TIFF EXIF files.
 - Improve capture and reporting of tool errors.
