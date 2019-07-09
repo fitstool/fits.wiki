@@ -1,9 +1,12 @@
-## Version 1.4.2 (TBD)
-- Add command line flag (-n) so that, if the input (-i) is a nested directory structure, the output (-o) will similarly be nested.
+## Version 1.5.0 (TBD)
+- Format and mime type output for some video formats have now been normalized: .mov, .m4v, .mp4, .meg-4, .avi, .rm, .rmvb, .wmv
+- Add command line flag (-n) so that, if the input (-i) is a nested directory structure, the output (-o) will be similarly nested.
 - Update Tika to v.1.20 due to security vulnerability.
 - Improve JHOVE identification of TIFF EXIF files.
 - Improve capture and reporting of tool errors.
 - Update to latest OTS JAR file.
+- Command line errors will not longer result in Java stack traces. Only a simple error message will be output.
+- All command line errors will result in an exit code of 1.
 
 ## Version 1.4.1 (4/10/2019)
 - Update Tika to v.1.19.1 due to security vulnerability.
