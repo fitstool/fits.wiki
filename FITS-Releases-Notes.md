@@ -7,7 +7,7 @@
 - Improve capture and reporting of tool errors.
 - Update to latest OTS JAR file.
 - Command line errors will not longer result in Java stack traces. Only a simple error message will be output.
-- All command line errors will result in an exit code of 1.
+- All command line errors will result in an exit code of 1. (As before, success is indicated by an exit code of 0.)
 
 ## Version 1.4.1 (4/10/2019)
 - Update Tika to v.1.19.1 due to security vulnerability.
