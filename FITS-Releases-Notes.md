@@ -8,8 +8,7 @@
 - Update to latest OTS JAR file.
 - Command line errors will no longer result in Java stack traces. Only a simple error message will be output.
 - All command line errors will result in an exit code of 1. (As before, success will result with an exit code of 0.)
-- Improve MediaInfo access to OS-specific native libraries.
-** Remove the element <fits_home>.</fits_home> from fits.xml since it is no longer necessary.
+- Improve MediaInfo access to OS-specific native libraries; Remove the element ```<fits_home>.</fits_home>``` from fits.xml since it is no longer necessary for MediaInfo.
 
 ## Version 1.4.1 (4/10/2019)
 - Update Tika to v.1.19.1 due to security vulnerability.
