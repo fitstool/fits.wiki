@@ -1,7 +1,7 @@
 ## Version 1.5.0 (TBD)
 - Format and mime type output for some video formats have now been normalized: .mov, .mp4, .meg-4, .avi, .rm, .rmvb, .wmv
 - Add command line flag (-n) so that, if the input (-i) is a nested directory structure, the output (-o) will be similarly nested.
-- Update Tika to v.1.21 due to security vulnerability.
+- Update Tika to v.1.22 due to security vulnerability.
 - Update Exiftool to v.11.54.
 - Improve JHOVE identification of TIFF EXIF files.
 - Improve capture and reporting of tool errors.
