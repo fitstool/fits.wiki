@@ -16,6 +16,8 @@ Several convenience methods are provided. (This is not a complete list).
 * Test for conflicting metadata values by name: Boolean hasConflict = hasConflictingMetadataElements("name");
 FITS_HOME is the directory containing the XML and tools directories. It can either be passed into the Fits() constructor, or it can be set as a system environment variable. All required FITS jars need to be on the classpath. The xml/nlnz directory also has to be added to the classpath.
 
+***
+
 ## Adding a Tool
 
 Any type of tool, whether it's based on Perl, Java, or something else entirely, can be added to FITS. Certain tools can extract technical metadata for files (e.g. Jhove, Exiftool, NLNZ ME), while others can only identify file formats (Droid, FFident, File Utility). In addition, different tools support different formats. Jhove and NLNZ ME support a small set of popular preservation formats, while Exiftool and File utility support a wide range.
@@ -44,6 +46,8 @@ If in addition to format identification the tool can be used for technical metad
 * > If so, create an XSLT file to transform the technical metadata output into FITS XML.
 * > If a XSLT to format mapping file exists, add the new format to it. For example: xml/exiftool/exiftool_xslt_map.xml
 
+***
+
 ## Overview of interfaces
 
 ### Tool
@@ -63,27 +67,29 @@ The ToolOutputConsolidator interface defines one method:
 
 Classes implementing the ToolOutputConsolidator must accept a list of ToolOutput objects, merge them, and return a FitsOutput object.
 
+***
+
 ## Technical overview of FITS processing
 
 1. Configuration load
 
-> * FITS_HOME environment variable is set up
-> * Fits.xml configuration file is loaded
-> * Tool wrappers are created
-> * Output consolidator is configured.
+* FITS_HOME environment variable is set up
+* Fits.xml configuration file is loaded
+* Tool wrappers are created
+* Output consolidator is configured.
 
 2. For each tool wrapper:
 
-* Each tool is executed on the input file creating a ToolOutput object containing a fits xml document
-* > For each tool a custom classloader is used to isolate this tool and its dependencies. This is especially important for Java-based tools where 3rd-party classes are invoked which might be different versions of the same classes used by other tools, each of which might have different public API's. For a technical implementation, see the Java class [ParentLastClassLoader.java](https://github.com/harvard-lts/fits/blob/master/src/main/java/edu/harvard/hul/ois/fits/tools/utils/ParentLastClassLoader.java).
-> * In addtion, each tool is started within its own thread.
-> * If necessary, XSLT is applied to tool output to create the FITS-compatible xml
-> * FITS mapping file is applied (xml/fits_xml_map.xml)
+* Each tool is executed on the input file creating a ToolOutput object containing a FITS xml document
+* For each tool a custom classloader is used to isolate this tool and its dependencies. This is especially important for Java-based tools where 3rd-party classes are invoked which might be different versions of the same classes used by other tools, each of which might have different public API's. For a technical implementation, see the Java class [ParentLastClassLoader.java](https://github.com/harvard-lts/fits/blob/master/src/main/java/edu/harvard/hul/ois/fits/tools/utils/ParentLastClassLoader.java).
+* In addtion, each tool is started within its own thread.
+* If necessary, XSLT is applied to tool output to create the FITS-compatible xml
+* FITS mapping file is applied (xml/fits_xml_map.xml)
 
 3. Consolidation
 
 * Format identities are consolidated
-> * the format tree (xml/fits_format_tree.xml) is consulted
+* the format tree (xml/fits_format_tree.xml) is consulted
 * Output from tools unable to identify the file or those who identified a less specific type are thrown out
 * Fileinfo sections are merged
 * Filestatus sections are merged
