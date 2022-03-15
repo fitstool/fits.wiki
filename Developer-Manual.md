@@ -1,4 +1,4 @@
-## Using the API
+## API Use
 
 FITS_HOME is the directory containing the XML and tools directories. It can either be passed into the Fits() constructor, or it can be set as a system environment variable. All required FITS jars need to be on the classpath. The xml/nlnz directory also has to be added to the classpath.
 
@@ -18,7 +18,7 @@ FITS_HOME is the directory containing the XML and tools directories. It can eith
 
 ***
 
-## Adding a Tool
+## Tool Addition
 
 Any type of tool, whether it's based on Perl, Java, or something else entirely, can be added to FITS. Certain tools can extract technical metadata for files (e.g. Jhove, Exiftool, NLNZ ME), while others can only identify file formats (Droid, FFident, File Utility). In addition, different tools support different formats. Jhove and NLNZ ME support a small set of popular preservation formats, while Exiftool and File utility support a wide range.
 
@@ -48,9 +48,8 @@ If in addition to format identification the tool can be used for technical metad
 
 ***
 
-## Overview of interfaces
+## Interfaces
 
-### Tool
 The Tool interface defines the following methods: 
 
 * ToolOutput extractInfo(File file) -- Called by FITS to invoke the tool against the input file. It must return a ToolOutput object containing valid FITS XML
@@ -60,7 +59,6 @@ The Tool interface defines the following methods:
 * void addExcludedExtension() -- Adds a file extension to specify that FITS should not use this tool wrapper to process files with that extension (set from xml/fits.xml tool definitions)
 * boolean hasExcludedExtension(String ext) -- Checks if the tool can process files having the provided file extension.
 
-### ToolOutputConsolidator
 The ToolOutputConsolidator interface defines one method: 
 
 * FitsOutput processResults(List<ToolOutput> results)
@@ -69,7 +67,7 @@ Classes implementing the ToolOutputConsolidator must accept a list of ToolOutput
 
 ***
 
-## Technical overview of FITS processing
+## FITS processing
 
 1. Configuration load
 
