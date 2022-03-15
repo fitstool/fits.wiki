@@ -1,4 +1,3 @@
-You can read the release notes [here](https://github.com/harvard-lts/fits/wiki/FITS-Releases-Notes).
+The [FITS Service](https://github.com/harvard-lts/FITSservlet) is a project that allows FITS to be deployed as a service on either Tomcat or JBoss. The project has been built with Java 8. (It has been tested on Tomcat 7, Tomcat 8, and minimally tested on JBoss 7.1.)
 
-## FITS as a Service
-There is now a separate project <a href="https://github.com/harvard-lts/FITSservlet">FITSservlet</a> to provide FITS as a service using either Tomcat or JBoss.
+FITS as a Service [release notes](https://github.com/harvard-lts/FITSservlet/wiki/FITS-Service-Releases-Notes) are available.
