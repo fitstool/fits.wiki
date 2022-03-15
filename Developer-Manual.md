@@ -1,0 +1,1 @@
+The FITS Developer Manual expands on the User Manual with information to support API integration, system integration, and diagrams.
