@@ -1,3 +1,7 @@
+## Version 1.5.1 (1/3/2022)
+- There are no functional changes in this release.
+- A few minor updates of dependencies. More will follow in subsequent releases.
+- Due to building on MacOS 11.6, there is now more output from system-level commands resulting in increased output for the test suite. Expected output in the tests have been updated to reflect this.
 ## Version 1.5.0 (9/10/2019)
 - Format and mime type output for some video formats have now been normalized: .mov, .mp4, .meg-4, .avi, .rm, .rmvb, .wmv
 - Add command line flag (-n) so that, if the input (-i) is a nested directory structure, the output (-o) will be similarly nested.
