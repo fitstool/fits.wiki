@@ -20,8 +20,7 @@ The latest version of FITS is configured to use these tools for identifying, val
 * Maintenance organization: Library of Congress
 * Details: embARC is written in Java. The FITS tool wrapper uses the provided API. Raw tool output is provided in XML format.
 * Formats supported: dpx
-* Notes:
-* Although the standalone embARC application processes DPX sequences natively, this integration with FITS only supports the processing of DPX files individually and not as a sequence.
+* Notes: Although the standalone embARC application processes DPX sequences natively, this integration with FITS only supports the processing of DPX files individually and not as a sequence.
 
 ### [ExifTool](https://exiftool.org/)
 * Capabilities: Identifies and extracts technical metadata.
@@ -63,16 +62,23 @@ The latest version of FITS is configured to use these tools for identifying, val
 * Formats Supported: jpg,tiff,gif,bmp,wav,mp3,xml,html,pdf,doc,wordperfect,msworks,odt
 
 ### OIS Audio Information
-* Maintenance organization:Harvard Library
+* Maintenance organization: Harvard Library
 * Formats supported: audio
-* OIS File Information
+
+### OIS File Information
 * Capabilities: Extracts technical metadata.
 * Maintenance organization:Harvard Library
-* Details: FileInfo creates FITS XML natively. It determines basic file information like file name, size, file system last modified date, and md5 checksums. It uses the fast md5 jar from http://www.twmacinta.com/myjava/fast_md5.php. Written by Harvard Library.
+* Details: FileInfo creates FITS XML without further normalization. It determines basic file information like file name, size, file system last modified date, and md5 checksums. It uses the fast md5 jar from http://www.twmacinta.com/myjava/fast_md5.php. Written by Harvard Library.
 * Formats Supported: Any
 
 ### OIS XML Information
 * Capabilities: Identifies and extracts technical metadata.
-* Maintenance organization:Harvard Library
-* Details: XmlMetadata creates FITS XML natively. Its sole purpose is to identify XML and parse out the default namespace and schema location. This is used for FITS text metadata. Written by Harvard Library.
+* Maintenance organization: Harvard Library
+* Details: XmlMetadata creates FITS XML without further normalization. Its sole purpose is to identify XML and parse out the default namespace and schema location. This is used for FITS text metadata. Written by Harvard Library.
 * Formats Supported: XML
+
+### VTT Tool
+* Capabilities: Identifies and extracts technical metadata.
+* Maintenance organization: Harvard Library
+* Details: VTT Tool creates FITS XML without further normalization. This is used for FITS text metadata. Written by Harvard Library.
+* Formats Supported: video
