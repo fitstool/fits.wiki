@@ -1,5 +1,8 @@
-[Developer Manual](https://github.com/harvard-lts/fits/wiki/Developer-Manual) -- developer-focused software documentation
+[Developer Manual](https://github.com/harvard-lts/fits/wiki/Developer-Manual)
+developer-focused software documentation
 
-[FITS as a Service](https://github.com/harvard-lts/fits/wiki/Fits-as-a-Service) -- separate project to provide FITS as a service using either Tomcat or JBoss.
+[FITS as a Service](https://github.com/harvard-lts/fits/wiki/Fits-as-a-Service)
+separate project to provide FITS as a service using either Tomcat or JBoss.
 
-[FITS Release Notes](https://github.com/harvard-lts/fits/wiki/FITS-Releases-Notes) -- expanded description of release notes and complete record of release notes.
+[FITS Release Notes](https://github.com/harvard-lts/fits/wiki/FITS-Releases-Notes)
+expanded description of release notes and complete record of release notes.
