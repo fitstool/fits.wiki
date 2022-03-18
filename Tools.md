@@ -15,6 +15,14 @@ The latest version of FITS is configured to use these tools for identifying, val
 * Details: DROID is written in Java. The FITS tool wrapper uses the provided API. The output is converted into a simple XML document and then converted to FITS XML using xml/droid/droid_to_fits.xslt. The DROID configuration file and signature file are located in the tools/droid directory.
 * Formats supported: many (> 1,000) - Listed in the DROID signature file
 
+[embARC](https://www.digitizationguidelines.gov/guidelines/embARC.html)
+* Capabilities: Identify and extract complete metadata from SMPTE DPX image files.
+* Maintenance organization: Library of Congress
+* Details: embARC is written in Java. The FITS tool wrapper uses the provided API. Raw tool output is provided in XML format.
+* Formats supported: dpx
+* Notes:
+* Although the standalone embARC application processes DPX sequences natively, this integration with FITS only supports the processing of DPX files individually and not as a sequence.
+
 ### [ExifTool](https://exiftool.org/)
 * Capabilities: Identifies and extracts technical metadata.
 * Maintenance: Phil Harvey
