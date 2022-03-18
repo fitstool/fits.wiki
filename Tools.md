@@ -15,7 +15,7 @@ The latest version of FITS is configured to use these tools for identifying, val
 * Details: DROID is written in Java. The FITS tool wrapper uses the provided API. The output is converted into a simple XML document and then converted to FITS XML using xml/droid/droid_to_fits.xslt. The DROID configuration file and signature file are located in the tools/droid directory.
 * Formats supported: many (> 1,000) - Listed in the DROID signature file
 
-[embARC](https://www.digitizationguidelines.gov/guidelines/embARC.html)
+### [embARC](https://www.digitizationguidelines.gov/guidelines/embARC.html)
 * Capabilities: Identify and extract complete metadata from SMPTE DPX image files.
 * Maintenance organization: Library of Congress
 * Details: embARC is written in Java. The FITS tool wrapper uses the provided API. Raw tool output is provided in XML format.
@@ -28,7 +28,8 @@ The latest version of FITS is configured to use these tools for identifying, val
 * Maintenance: Phil Harvey
 * Details: Exiftool is written in Perl. A windows executable is also provided. The Exiftool tool wrapper detects the operating system type and calls the appropriate version of the tool. The tab-delimited output is captured, converted to a simple XML structure, and then converted to FITS XML using xslt. xml/exiftool/exiftool_xslt_map.xml is used to determine which XSLT to apply for the given identified format.
 * Formats Supported: jpg,tiff,jp2,gif,bmp,png,psd,dng,wav,mp3,mp4,m4a,aiff,rm,ogg,flac,xml,html,pdf,doc
-ffident
+
+### ffident
 * Capabilities: Identifies file formats.
 * Maintenance: no longer maintained - [archived site](http://web.archive.org/web/20061106114156/http://schmidt.devlib.org/ffident/index.html)
 * Details: FFIdent is written in Java. The FITS tool wrapper uses the provided API. Output is converted into a simple XML document and then converted to FITS XML using xml/ffident/ffident_to_fits.xslt.
